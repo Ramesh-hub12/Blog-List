@@ -1,0 +1,20 @@
+/* Write your CSS code here */
+.user-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.name {
+  font-family: 'Roboto';
+  font-size: 28px;
+  font-weight: 700;
+  color: #12022f;
+}
+.description {
+  font-family: 'Roboto';
+  font-size: 28px;
+  font-weight: 700;
+  color: #616e7c;
+}
